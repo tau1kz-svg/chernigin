@@ -1,0 +1,25 @@
+# Зависимости
+node_modules/
+
+# Переменные окружения
+.env
+.env.example
+
+# Сессия WhatsApp
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Аудио файлы
+audio_messages/
+
+# Логи
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Временные файлы
+*.tmp
+*.temp

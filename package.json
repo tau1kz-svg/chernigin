@@ -1,0 +1,26 @@
+{
+  "name": "whatsappch",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "pm2:start": "pm2 start ecosystem.config.js",
+    "pm2:stop": "pm2 stop whatsapp-bot",
+    "pm2:restart": "pm2 restart whatsapp-bot",
+    "pm2:logs": "pm2 logs whatsapp-bot",
+    "pm2:status": "pm2 status"
+  },
+  "keywords": ["whatsapp", "bot", "whisper", "translation"],
+  "author": "",
+  "license": "ISC",
+  "description": "WhatsApp бот с распознаванием речи и автоматическим переводом",
+  "dependencies": {
+    "@google-cloud/speech": "^7.2.1",
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3",
+    "form-data": "^4.0.5",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.26.0"
+  }
+}
